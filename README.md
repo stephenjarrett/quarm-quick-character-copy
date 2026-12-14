@@ -24,7 +24,7 @@ A modern GUI tool for managing character configurations in Project Quarm. Easily
 
 **If you don't have Python installed**, see [INSTALL.md](INSTALL.md) for detailed installation instructions.
 
-1. Install Python 3.8 or higher (download from [python.org](https://www.python.org/downloads/))
+1. Install Python 3.11 or higher (download from [python.org](https://www.python.org/downloads/))
    - **Important**: Check "Add Python to PATH" during installation
 2. Install dependencies:
    ```bash
